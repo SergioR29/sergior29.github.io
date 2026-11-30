@@ -1990,6 +1990,10 @@ body {
     object-fit: contain;
 }
 
+.skills-category-icons .rounded-skill-icon {
+    border-radius: 0.5rem;
+}
+
 .skills-category-icons .pattern-icon {
     width: 48px;
     height: 48px;
