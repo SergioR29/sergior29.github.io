@@ -484,150 +484,6 @@ body {
     margin-bottom: 0;
 }
 
-.status-badge--unavailable {
-    gap: 0.5rem;
-    padding: 0.35rem 0.85rem;
-    color: #fca5a5;
-    border-color: rgba(239, 68, 68, 0.3);
-}
-
-.availability-toggle {
-    appearance: none;
-    gap: 0.6rem;
-    border-color: rgba(239, 68, 68, 0.3);
-    color: #fca5a5;
-    cursor: pointer;
-    font: inherit;
-    font-size: 0.83rem;
-    text-align: left;
-    transition: var(--transition-smooth);
-}
-
-.availability-toggle:hover,
-.availability-toggle:focus-visible {
-    border-color: rgba(239, 68, 68, 0.65);
-    background: rgba(127, 29, 29, 0.16);
-}
-
-.availability-toggle.is-expanded {
-    border-color: rgba(148, 163, 184, 0.35);
-    background: rgba(71, 85, 105, 0.28);
-    color: #cbd5e1;
-}
-
-.availability-indicator {
-    flex: 0 0 8px;
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: #dc2626;
-    box-shadow: 0 0 8px rgba(239, 68, 68, 0.65);
-}
-
-.availability-toggle[data-availability="available"] .availability-indicator {
-    background: #10b981;
-    box-shadow: 0 0 8px rgba(16, 185, 129, 0.65);
-}
-
-.availability-control-row {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.55rem;
-}
-
-.availability-code-hint {
-    appearance: none;
-    display: inline-flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 0.45rem;
-    padding: 0;
-    border: 0;
-    background: transparent;
-    color: #86efac;
-    font-family: var(--font-code);
-    font-size: 0.68rem;
-    line-height: 1.45;
-    text-align: left;
-    cursor: pointer;
-}
-
-.availability-code-hint:hover {
-    text-decoration: underline;
-    text-decoration-style: dotted;
-    text-underline-offset: 3px;
-}
-
-.availability-code-hint:focus-visible {
-    outline: 1px solid var(--accent-cyan);
-    outline-offset: 3px;
-    border-radius: 2px;
-}
-
-.availability-code-hint.is-expanded {
-    color: #cbd5e1;
-}
-
-.availability-code-hint.is-expanded .availability-code-arrow {
-    color: #cbd5e1;
-}
-
-.availability-code-arrow {
-    color: var(--accent-cyan);
-    font-size: 0.9rem;
-    font-weight: 700;
-}
-
-.hero-unavailability-message[hidden] {
-    display: none;
-}
-
-.hero-unavailability-message {
-    width: calc(100% + 3rem);
-}
-
-.status-badge-unavailable-copy {
-    color: #fca5a5;
-    font-size: 0.8rem;
-    font-weight: 600;
-}
-
-.contact-info-list .contact-unavailability {
-    display: flex;
-    flex-wrap: nowrap;
-    align-items: center;
-    gap: 0.65rem;
-    padding-left: 0.65rem;
-    padding-right: 0.35rem;
-    width: 100%;
-    max-width: 100%;
-    margin-bottom: 0;
-    border-radius: var(--radius-md);
-}
-
-.contact-unavailability .status-badge-unavailable-copy {
-    min-width: 0;
-    line-height: 1.45;
-}
-
-.status-indicator-unavailable {
-    display: inline-flex;
-    flex: 0 0 16px;
-    align-items: center;
-    justify-content: center;
-    width: 16px;
-    height: 16px;
-    border-radius: 50%;
-    background: #dc2626;
-    box-shadow: 0 0 10px rgba(239, 68, 68, 0.65);
-    color: #fff;
-    font-family: Arial, sans-serif;
-    font-size: 12px;
-    font-weight: 700;
-    line-height: 1;
-}
-
 .status-badge-copy {
     display: grid;
     min-width: 0;
@@ -2532,9 +2388,9 @@ body {
         gap: 3rem;
     }
 
-    .hero-unavailability-message {
+    /* .hero-unavailability-message {
         width: 100%;
-    }
+    } */
 
     .hero-container > *,
     .hero-content {
